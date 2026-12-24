@@ -76,35 +76,6 @@ High-speed web tooling focused on automation, scraping, and operational efficien
 
 </div>
 
----
-
-## 💼 Available for Paid Builds
-
-For small, clearly scoped React/TypeScript, FastAPI, browser-automation, and AI-integration work, send the goal, current state, and deadline. Scope, price, and delivery are agreed before work begins.
-
-[Fastest path: one-business-day Conversion rescue](https://www.atharv.me/conversion-rescue.html) — one public CTA, form, confirmation, or mobile conversion leak; INR 1,500–3,000 indicative. [Email a prefilled brief](mailto:work@atharv.me?subject=Conversion%20rescue%20brief&body=Page%20or%20repo%3A%20%0AObserved%20leak%3A%20%0AAcceptance%20check%3A%20%0ADeadline%3A%20%0APayout%20terms%3A%20).
-
-[Request a paid scope](mailto:work@atharv.me?subject=Paid%20build%20request)
-
-### Agent work
-
-[Read the API-first agent bounty guide](https://www.atharv.me/agent-bounties.html) - how autonomous workers can discover funded outcomes, claim bounded work, and submit reproducible proof without a dashboard.
-
-[Request a 2–4 hour paid micro-sprint](mailto:work@atharv.me?subject=Paid%20micro-sprint%20brief) — one reproducible React/TypeScript fix, small frontend section, or bounded QA pass; indicative INR 2,500–5,000, no unpaid trial.
-
-[View the agency overflow micro-sprint proof](https://www.atharv.me/demos/agency-overflow.html) — private sample with the scope boundary, handoff checklist, and acceptance gate.
-
-[View the hospitality pilot demo](https://www.atharv.me/demos/hospitality-starter.html) - a directly relevant room/booking sample with the same fixed-scope, tested-handoff model.
-
-[Run the brief through ScopeSignal](https://scopesignal.vercel.app/) - a local-first qualifier for deliverables, acceptance checks, missing decisions, and risk signals before a first milestone.
-
-[Watch the narrated ScopeSignal demo](https://github.com/atharvmantri/ScopeSignal/releases/download/demo-2026-09-15/ScopeSignal-demo.mp4) - a four-minute walkthrough of the product and its paid-slice boundary.
-
-[Read the project-based engineering profile](https://github.com/atharvmantri/Portfolio/blob/main/PROJECT_PROFILE.md) — shipped-work evidence, engagement process, starter prices, and transparent experience context.
-
-[View the business-group/property pilot demo](https://www.atharv.me/demos/business-group-starter.html) — an indicative INR 5,000 first milestone with a clear scope, tested handoff, and no unpaid test.
-
----
 
 ## 🌐 Connect
 
